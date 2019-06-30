@@ -3,7 +3,8 @@
 
 ## ValidatedForm
 
-### `onSubmit`
+### Props
+#### `onSubmit`
 Gets called on form submit, only when all `FormGuard` tags are satisfied (their `validatesWith` functions return `true`.  
 
 |   |   |
@@ -12,7 +13,7 @@ Gets called on form submit, only when all `FormGuard` tags are satisfied (their 
 | `values` | Object containing the values of all the form fields, indexed by field `name` attribute |
 | `reset` | Function that will reset the form when called. |
 
-### `formVals`
+#### `formVals`
 Pass an object, keyed by field `name` attribute, to give the form initial values. 
 
 ## FormGuard
@@ -21,10 +22,12 @@ The `FormGuard` component encapsulates the form error messages, as well as the v
 
 If the validation fails, then the `FormGuard` `children` are shown.  `children` is usually an error message string, but could be any HTML.  The children are wrapped in a `span` tag and has the CSS class `.validation-error`.  Any form elements associated with the failed validation have the CSS class `input-invalid` applied.
 
-### `watches` 
+### Props
+
+#### `watches` 
 A string or array of strings representing which form field names to watch.  
   
-### `validatesWith` 
+#### `validatesWith` 
 A function that receives the values of the fields described by the `watches` prop, and returns true if the parameter values should be considered valid.   
 
 * If the `watches` prop is a string, then `validatesWith` will receive one argument, the value of the field with `name` attribute matching the `watches` string.    
