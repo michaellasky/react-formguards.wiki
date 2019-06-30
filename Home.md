@@ -4,16 +4,16 @@
 ## ValidatedForm
 
 ### `onSubmit`
-onSubmit gets called on form submit only when all FormGuards are satisfied.  
+Gets called on form submit, only when all `FormGuard` tags are satisfied (their `validatesWith` functions return `true`.  
 
 |   |   |
 |---|---|
-| `event` | [HTMLFormElement submit event](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event) This is the event you'd normally get onSubmit from a &lt;form&gt; tag |
+| `event` | [HTMLFormElement submit event](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event) This is the event you'd normally get when submitting a `&lt;form&gt;` |
 | `values` | Object containing the values of all the form fields, indexed by field `name` attribute |
 | `reset` | Function that will reset the form when called. |
 
 ### `formVals`
-Pass an object, keyed by field name, to give the form initial values. 
+Pass an object, keyed by field `name` attribute, to give the form initial values. 
 
 ## FormGuard
 
