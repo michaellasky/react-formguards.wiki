@@ -13,7 +13,7 @@ onSubmit gets called on form submit only when all FormGuards are satisfied.
 | `reset` | Function that will reset the form when called. |
 
 ### `formVals`
-Pass an objected, keyed by field name, to give the form initial values. 
+Pass an object, keyed by field name, to give the form initial values. 
 
 ## FormGuard
 
