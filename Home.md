@@ -23,7 +23,7 @@ Pass an object, keyed by field [`name`](https://developer.mozilla.org/en-US/docs
 
 The `FormGuard` component encapsulates the form error messages, as well as the validation functions that determine when that message should be shown.  
 
-If the validation fails, then the `FormGuard` `children` are shown.  `children` is usually an error message string, but could be any HTML.  The children are wrapped in a [`span`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/span) tag and has the CSS class `.validation-error`.  Any form elements associated with the failed validation have the CSS class `.input-invalid` applied.
+If the validation fails, then the `FormGuard` `children` are shown.  `children` is usually an error message string, but could be any HTML.  The children are wrapped in a [`span`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/span) tag which has the CSS class `.validation-error`.  Any form elements associated with the failed validation have the CSS class `.input-invalid` applied.
 
 ### Props
 
