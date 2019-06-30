@@ -8,7 +8,7 @@ Gets called on form submit, only when all `FormGuard` tags are satisfied (their 
 
 |   |   |
 |---|---|
-| `event` | [HTMLFormElement submit event](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event) This is the event you'd normally get when submitting a `&lt;form&gt;` |
+| `event` | [HTMLFormElement submit event](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event) This is the event you'd normally get when submitting a &lt;form&gt; |
 | `values` | Object containing the values of all the form fields, indexed by field `name` attribute |
 | `reset` | Function that will reset the form when called. |
 
@@ -19,7 +19,7 @@ Pass an object, keyed by field `name` attribute, to give the form initial values
 
 The `FormGuard` component encapsulates the form error messages, as well as the validation functions that determine when that message should be shown.  
 
-If the validation fails, then the `FormGuard` `children` are shown.  `children` is usually an error message string, but could be any HTML.  The children are wrapped in a `&lt;span&gt;` tag and has the CSS class `.validation-error`.  Any form elements associated with the failed validation have the CSS class `input-invalid` applied.
+If the validation fails, then the `FormGuard` `children` are shown.  `children` is usually an error message string, but could be any HTML.  The children are wrapped in a `span` tag and has the CSS class `.validation-error`.  Any form elements associated with the failed validation have the CSS class `input-invalid` applied.
 
 ### `watches` 
 A string or array of strings representing which form field names to watch.  
