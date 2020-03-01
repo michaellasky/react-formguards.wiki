@@ -19,6 +19,9 @@ Gets called on form submit, only when all `FormGuard` tags are satisfied (their 
 #### `formVals`
 Pass an object, keyed by field [`name`](https://developer.mozilla.org/en-US/docs/Web/API/Element/name) attribute, to give the form initial values. 
 
+#### `useFieldsets` (default: false)
+Pass true and the values passed to onsubmit will be in an object hierarchy dictated by fieldset nesting within the form.  See: [example-fieldsets](https://michaellasky.github.io/react-formguards/#fieldsets)
+
 ## &lt;FormGuard /&gt;
 
 The `FormGuard` component encapsulates the form error messages, as well as the validation functions that determine when that message should be shown.  
